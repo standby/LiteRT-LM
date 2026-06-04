@@ -84,6 +84,7 @@ internal object LiteRtLmJni {
     decodeTokens: Int,
     cacheDir: String,
     mainNpuNativeLibraryDir: String,
+    enableSpeculativeDecoding: Boolean?,
   ): Long
 
   /**
