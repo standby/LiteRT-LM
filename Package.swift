@@ -58,7 +58,8 @@ let package = Package(
         "Info.plist",
       ],
       linkerSettings: [
-        .unsafeFlags(["-Xlinker", "-all_load"])
+        // -all_load relocated to the consuming app's OTHER_LDFLAGS so this
+        // product is consumable as an SPM dependency (no unsafe flags).
       ]
     ),
     // Separate test targets for each file to avoid naming conflicts:
